@@ -32,7 +32,6 @@ All image decoding, 3D LUT grading, EXIF handling, and ZIP packaging happen loca
   - Configurable starting index (`img1`, `01-`, etc.) for appending to existing galleries.
   - Cyrillic/Serbian-aware filename slugification and bilingual (`title` / `titleSr`) metadata fields.
   - Camera EXIF preserved on full-size JPEGs (GPS stripped, orientation normalized to `1`); metadata stripped on preview thumbnails.
-- **Two Deployment Modes:** Static web app (`dist/`) for hosting on GitHub Pages, plus a single-file offline bundle (`portable/index.html`) with a strict SHA-256 CSP.
 
 ---
 
@@ -58,32 +57,6 @@ All image decoding, 3D LUT grading, EXIF handling, and ZIP packaging happen loca
 | **Full size** (`url`) | 2,400 px (1,600–2,400) | JPEG (Q85) | `images/full/01-photo.jpg` | sRGB, camera EXIF kept, GPS stripped |
 
 Images keep their aspect ratio, auto-orient, and are never upscaled if smaller than the chosen cap.
-
----
-
-## Local Development
-
-Requires **Node.js 22.12+** (or current LTS).
-
-```sh
-npm install
-npm run dev
-```
-
-### Build Commands
-
-```sh
-# Build both the static site (dist/) and the offline single-file app (portable/index.html)
-npm run build
-
-# Rebuild only the single-file portable version
-npm run build:portable
-
-# Preview the production dist/ build locally
-npm run preview
-```
-
-> **Windows PowerShell note:** If script execution is restricted, use `npm.cmd install`, `npm.cmd run dev`, and `npm.cmd run build`.
 
 ---
 
