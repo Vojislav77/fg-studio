@@ -64,7 +64,6 @@ Images keep their aspect ratio, auto-orient, and are never upscaled if smaller t
 
 - **Vanilla ES Modules + CSS** (zero UI framework dependencies)
 - **WebGL2 / Canvas 2D** for real-time 3D LUT grading
-- **Vite 8** for dev server and bundling
 - **JSZip** for client-side ZIP generation
 - **piexifjs** for reading and reinjecting sanitized camera EXIF
 
