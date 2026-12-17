@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Fotogalerija Studio",
-  "short_name": "Fotogalerija",
+  "name": "FG Studio",
+  "short_name": "FG Studio",
   "description": "Local photo grading and portfolio export",
   "start_url": "./",
   "scope": "./",

@@ -1,0 +1,20 @@
+{
+  "name": "fg-studio",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && npm run build:portable",
+    "build:portable": "node scripts/build-portable.mjs",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "dependencies": {
+    "jszip": "^3.10.2",
+    "piexifjs": "^1.0.6"
+  },
+  "private": true,
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
