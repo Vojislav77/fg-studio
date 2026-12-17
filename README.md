@@ -25,6 +25,7 @@ All image decoding, 3D LUT grading, EXIF handling, and ZIP packaging happen loca
   - *Original* — Neutral starting values
 - **RapidRAW `.rrpreset` Import & Export:** Drag-and-drop or import single `.rrpreset` files and packs (supports tone, WB, saturation/vibrance, 8-channel HSL, 3-way color grading, curves, grain, and vignette), or save your own custom grades as `.rrpreset` JSON.
 - **GPU-Accelerated Preview:** 33³ 3D LUT rendered via WebGL2 `sampler3D` with filmic multiplicative vignette and luminance-tapered grain, plus an automatic Canvas 2D fallback.
+- **Non-Destructive Crop & Rotate:** Interactive 8-handle crop overlay with rule-of-thirds grid, aspect-ratio presets (`Free`, `Original`, `1:1`, `4:3`, `3:2`, `16:9`, `4:5`, `9:16`), 90° rotate left/right, horizontal/vertical flip, and `-45°` to `+45°` fine straighten with automatic corner-safe scaling. Transforms are per-photo, undoable, and applied at full native resolution on export.
 - **Precision Inspection Tools:** Interactive Before/After split slider, hold `Space` for original, toggleable RGB/Luma histogram, 100% zoom & drag-to-pan, HiDPI preview scaling, and fullscreen mode.
 - **Batch Queue & Undo/Redo:** Drag-and-drop or button reordering, `Ctrl+Z` / `Ctrl+Shift+Z` undo/redo history, `Apply to all photos` for grades, `Apply place & category to all` for metadata, double-click any slider to reset, and tab-close protection.
 - **Portfolio-Ready Export:**
@@ -40,6 +41,8 @@ All image decoding, 3D LUT grading, EXIF handling, and ZIP packaging happen loca
 | Shortcut | Action |
 | --- | --- |
 | `Space` (hold) | View original ungraded photo |
+| `C` | Toggle Crop & Rotate mode |
+| `Enter` / `Esc` | Apply and exit Crop & Rotate mode |
 | `H` | Toggle RGB/Luma histogram |
 | `Z` | Toggle 100% zoom / Fit |
 | `[` / `]` or `↑` / `↓` | Previous / next photo in queue |
@@ -64,6 +67,7 @@ Images keep their aspect ratio, auto-orient, and are never upscaled if smaller t
 
 - **Vanilla ES Modules + CSS** (zero UI framework dependencies)
 - **WebGL2 / Canvas 2D** for real-time 3D LUT grading
+- **Vite 8** for dev server and bundling
 - **JSZip** for client-side ZIP generation
 - **piexifjs** for reading and reinjecting sanitized camera EXIF
 
